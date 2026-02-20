@@ -1,0 +1,8 @@
+Model,Type,MSE,MAE,PICP,MPIW
+NS AR,Benchmark,0.1342,0.0783,0.9891,0.0052
+NS VAR,Benchmark,0.1189,0.0705,0.976,0.0042
+NSS AR,Benchmark,0.1262,0.0743,0.9978,0.4758
+NSS VAR (best benchmark),Benchmark,0.1309,0.0786,0.9592,0.0041
+YC_ATT ensemble (M=150),DeepYC,0.6374,0.1856,0.9669,0.0095
+YC_ATT ensemble (M=30),DeepYC,2.1389,0.3825,0.821,0.0177
+YC_ATT ensemble (paper),Paper reference,0.2887,0.2616,0.9191,0.0106
